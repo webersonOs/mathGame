@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogo de Matemática Divertido</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Tela inicial -->
+  <div id="start-screen" class="start-screen">
+    <h1>🧠 Bem-vindo ao Jogo de Matemática!</h1>
+    <p>Teste sua mente com soma, subtração e multiplicação. Escolha o nível e divirta-se!</p>
+    <button id="play-button">Começar</button>
+  </div>
+
+  <!-- Container do jogo -->
+  <div class="game-container fade-in">
+    <h1>🧠 Jogo de Matemática</h1>
+
+    <div class="top-row">
+      <div id="score">⭐ Pontuação: 0</div>
+      <div id="lives">❤️❤️❤️</div>
+      <div id="timer">⏱️ Tempo: --</div>
+      <div id="phase">🎯 Fase: 1</div>
+    </div>
+
+    <label for="level">Escolha o nível:</label>
+    <select id="level">
+      <option value="easy">Fácil</option>
+      <option value="medium">Médio</option>
+      <option value="hard">Difícil</option>
+    </select>
+
+    <button id="start">🎮 Iniciar Fase</button>
+
+    <div id="question">Clique em "Iniciar Fase" para começar</div>
+    <input type="number" id="answer" placeholder="Digite sua resposta" disabled />
+    <button id="submit" disabled>Responder</button>
+
+    <div id="feedback"></div>
+    <div id="mascot" class="mascot">😀</div>
+
+    <hr />
+
+    <div id="ranking" class="ranking">
+      <h2>🏆 Ranking</h2>
+      <ol id="ranking-list"></ol>
+    </div>
+  </div>
+
+  <!-- Sons -->
+  <audio id="correctSound" src="sounds/correct.mp3"></audio>
+  <audio id="wrongSound" src="sounds/wrong.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,142 @@
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(to bottom, #a2d4f5, #fceabb);
+  text-align: center;
+  padding: 30px;
+}
+
+.start-screen {
+  background-color: #fff;
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  max-width: 500px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.start-screen h1 {
+  font-size: 36px;
+  color: #ff6347;
+}
+
+.start-screen p {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+#play-button {
+  font-size: 20px;
+  padding: 12px 24px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#play-button:hover {
+  background-color: #45a049;
+}
+
+.game-container {
+  background-color: #fff8dc;
+  padding: 40px;
+  border-radius: 20px;
+  display: none;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  max-width: 480px;
+  margin: auto;
+}
+
+.fade-in {
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.top-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 8px 12px;
+  justify-items: center;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: #ff6347;
+  font-size: 32px;
+}
+
+select, input, button {
+  font-size: 18px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+#question {
+  font-size: 22px;
+  margin-top: 10px;
+  min-height: 28px;
+}
+
+#feedback {
+  font-size: 20px;
+  margin-top: 12px;
+  color: #333;
+  min-height: 26px;
+}
+
+#score, #lives, #timer, #phase {
+  font-size: 18px;
+  margin-top: 4px;
+}
+
+.mascot {
+  font-size: 80px;
+  margin-top: 20px;
+  transition: transform 0.3s ease;
+}
+
+.mascot.happy {
+  transform: scale(1.2) rotate(6deg);
+}
+
+.mascot.sad {
+  transform: scale(0.9) rotate(-6deg);
+}
+
+.ranking {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.ranking h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+#ranking-list {
+  padding-left: 24px;
+}
+
+
+
+
+
